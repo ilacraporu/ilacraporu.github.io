@@ -1,0 +1,4 @@
+{
+ "motor": ["veri/kartlar.js","veri/kurallar.js","veri/vakalar.js","veri/dizin.js","veri/kilavuz.js","veri/tedavi.js","veri/marka.js","veri/ilaclar.js","veri/guc.js","veri/titrasyon.js","veri/surum.js","motor/temel.js","motor/hesap.js","arayuz/bilesen.js","veri/bobrek-doz.js","veri/yetki.js","veri/secim.js","veri/sut-metin.js","motor/doz.js","motor/kosul.js","motor/tani-diger.js","motor/tani-ht.js","motor/tani-lipid.js","motor/tani-dm.js","motor/hasta.js","motor/guvenlik.js","motor/karar.js","arayuz/form.js"],
+ "arayuz": ["arayuz/ortak.js","arayuz/titrasyon.js","arayuz/arama.js","arayuz/kart.js","arayuz/liste.js","arayuz/degerlendirme.js","arayuz/sayfalar.js","arayuz/gezinme.js","arayuz/tema.js"]
+}

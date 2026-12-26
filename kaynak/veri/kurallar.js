@@ -1,0 +1,58 @@
+/* Genel rapor kuralları, SUT değişiklikleri, kaynak listesi */
+const KURAL = [
+  ["Rapor yetkisinin dayanağı","SUT, uzman hekim raporunu ilgili tek uzman hekimin düzenlediği rapor olarak tanımlar (4.1.3). Branş sayılmışsa yalnız o branşlar düzenler. Sayılmamışsa AHU da düzenleyebilir; SUT bunu ayrıca yazmaz, MEDULA reddederse il SGK’ya sor."],
+  ["Uzman olmayan aile hekimi","Rapor çıkaramaz. Sözleşmeli aile hekimi, 4.1.1 (8) uyarınca aile hekimliği uzmanının <b>yazabildiği</b> ilaçları reçete edebilir."],
+  ["Süre","En fazla 2 yıl. Kısalar: klopidogrel 12 ay, DMAH 6 ay, YOAK 1 yıl, KY’de SGLT2i 1 yıl."],
+  ["Reçete miktarı","İlk kez yazılan ilaç raporlu olsa bile en fazla 1 ay. Sonra 3 ay. Rapor düzenleyebildiğin EK-4/D ilacında 1 yıla kadar reçete yazıp 3’er ay aldırabilirsin (4.1.6; renkli reçete ve bazı maddeler hariç)."],
+  ["Raporda doz","Genelde etken madde yeterli. Doz yazarsan aşamazsın. EK-4/F ilaçlarında doz, plan ve süre yazılır; ARB, rilmeniden ve moksonidin istisnadır. DMAH’ta doz zorunlu."],
+  ["Tanı","Teşhis açık yazılır, ICD-10 eklenir. “HT”, “DM” gibi kısaltma muafiyet raporunda iade nedenidir."],
+  ["SUT değişirse","Raporun yeni hükme uygunsa süresi sonuna kadar geçerli kalır."],
+  ["İade edilen rapor","Düzeltilebilir. Yeni rapor açmadan önce düzeltme yolunu dene."],
+  ["Tetkik belgesi","Kriterler e-raporun içinde değer ve tarihle yazılır; ayrıca belge eklenmez (4.1.3 (11))."],
+  ["Reçete uyarı kodları","279 hipertansiyon; 256 BPH; 276 kronik kalp yetmezliği (SGLT2i); 322 kronik böbrek yetmezliği (SGLT2i); 231 astım; 232 KOAH; 253 gebelik (DMAH); 254 diyabetik nöropati (duloksetin)."],
+  ["Kılavuz düğmelerinin rengi","<b>Yeşil:</b> SUT, kılavuzun önerdiği tedaviyi ödüyor. <b>Sarı:</b> yalnız bir kısmını veya ek koşulla ödüyor ya da kılavuzun önermediğini ödüyor. <b>Kırmızı:</b> önerilen hastaların belirgin kısmını ödemiyor. Renk ödemeyi anlatır; tedavinin doğruluğunu veya rapor yetkini değil. Karşılaştırma ve renk kararı bu rehbere ait."]
+];
+const DEGISIM = [
+  ["12.12.2026","YOAK’ta varfarin/INR ön şartı kalktı; eşlik eden risk ölçütü geldi."],
+  ["12.12.2026","Statin risk faktörlerine “antiretroviral alan HIV” eklendi."],
+  ["12.12.2026","Naproksen+esomeprazol EK-4/F 90’a girdi."],
+  ["29.08.2026","SGLT2i maddesine “tip 2 diyabet” ibaresi eklendi."],
+  ["29.08.2026","Leflunomid: rapora dayanarak aile hekimi reçete edebilir."],
+  ["25.11.2025","DMAH raporu en fazla 6 ay, uzunu kurul."],
+  ["12.12.2026","DMAH, gebelik: KHD’nin 10 ay süreli raporuyla tüm hekimler yazar."],
+  ["08.04.2026","Çölyak ödeme tutarları arttı."]
+];
+const KAYNAK = [
+  ["SUT konsolide metin ve ekleri (mevzuat.gov.tr)","https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=17229&MevzuatTur=9&MevzuatTertip=5"],
+  ["TÜRKDİAB Diyabet Tanı ve Tedavi Rehberi 2026","https://www.turkdiab.org"],
+  ["Türk Hipertansiyon Uzlaşı Raporu 2025","https://tkd.org.tr"],
+  ["TEMD kılavuzları: Tiroid 2025, Osteoporoz 2025, Dislipidemi 2021","https://temd.org.tr/yayinlar/kilavuzlar"],
+  ["ACR Gut Kılavuzu 2020","https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"],
+  ["ADA Standards of Care 2026, bölüm 9 (ilaç dozları)","https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"],
+  ["Alman Nöroloji Derneği nöropatik ağrı kılavuzu","https://pmc.ncbi.nlm.nih.gov/articles/PMC7650069/"],
+  ["Kalp yetersizliğinde ilaç dozları, uygulama derlemesi","https://pmc.ncbi.nlm.nih.gov/articles/PMC11911621/"],
+  ["GOLD 2027 Raporu","https://goldcopd.org/2027-gold-report-and-pocket-guide/"],
+  ["KDIGO KBH Kılavuzu 2024","https://kdigo.org/guidelines/ckd-evaluation-and-management/"],
+  ["ADA/EASD Tip 2 Diyabet Uzlaşısı 2022","https://pmc.ncbi.nlm.nih.gov/articles/PMC9510507/"],
+  ["Avrupa Tiroid Derneği (ETA) 2025","https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/"],
+  ["NOGG Osteoporoz Kılavuzu 2021","https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/"],
+  ["GINA 2026","https://ginasthma.org"],
+  ["ADA Standards of Care in Diabetes—2027, bölüm 7","https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in"],
+  ["ADA Standards of Care in Diabetes—2027, bölüm 9","https://diabetesjournals.org/care/article/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment"],
+  ["ADA Standards of Care in Diabetes—2027, bölüm 10","https://diabetesjournals.org/care/article/50/Supplement_1/S247/173040/10-Cardiovascular-Disease-and-Risk-Management"],
+  ["ADA Standards of Care in Diabetes—2027, bölüm 11","https://diabetesjournals.org/care/article/50/Supplement_1/S279/173021/11-Chronic-Kidney-Disease-and-Risk-Management"],
+  ["ADA Standards of Care in Diabetes—2027, bölüm 4","https://diabetesjournals.org/care/article/50/Supplement_1/S64/173036/4-Comprehensive-Medical-Evaluation-and-Assessment"],
+  ["ESC Hipertansiyon Kılavuzu 2024","https://academic.oup.com/eurheartj/article/45/38/3912/7741010"],
+  ["ESC/EAS Dislipidemi Odaklı Güncelleme 2025 (ESC özeti)","https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/"],
+  ["ESC/EACTS Atriyal Fibrilasyon Kılavuzu 2024 (özet makale)","https://doi.org/10.1093/europace/euae298"],
+  ["ESC Kronik Koroner Sendrom Kılavuzu 2024 (derleme)","https://academic.oup.com/ehjacc/article/14/3/178/7917416"],
+  ["ESC Akut Koroner Sendrom Kılavuzu 2023 (özet makale)","https://pmc.ncbi.nlm.nih.gov/articles/PMC11413259/"],
+  ["ESC Kalp Yetersizliği Kılavuzu 2026","https://academic.oup.com/eurheartj/article/47/38/5346/8766302"],
+  ["ESC/ERA KVH ve KBH Kılavuzu 2026","https://academic.oup.com/ndt/article/41/Supplement_4/1/9117527"],
+  ["GINA 2026 özet kılavuzu","https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"],
+  ["SGK ödeme listesi (EK-4/A), Aralık 2026"],
+  ["İlaçların kısa ürün bilgileri (KÜB)","https://www.ilacabak.com/"],
+  ["SCORE2 (Eur Heart J 2021)","https://doi.org/10.1093/eurheartj/ehab309"],
+  ["SCORE2-OP (Eur Heart J 2021)","https://doi.org/10.1093/eurheartj/ehab312"],
+  ["SCORE2-Diabetes (Eur Heart J 2023)","https://doi.org/10.1093/eurheartj/ehad260"]
+];
