@@ -1,6 +1,7 @@
 /* İçerik sürümü. SUTT yalnız SUT metni gerçekten yeniden kontrol edildiğinde değiştirilir. */
-const SURUM_NO = '2026.12.11', SUTU = KAYNAK[0][1], SUTT = '26.12.2026';
+const SURUM_NO = '2026.12.12', SUTU = KAYNAK[0][1], SUTT = '26.12.2026';
 const SURUM = [
+  ['27.12.2026', 'Koyu tema siyah zemine geçti; büyük renkli kutular geceye göre koyultuldu.'],
   ['26.12.2026', 'Bilgisayarda liste solda kalır, kart sağda açılır.'],
   ['26.12.2026', 'Eğitimde kaldığın yer bu cihazda saklanır.'],
   ['26.12.2026', 'Eğitim 50 vakaya çıktı: hipertansiyon, diyabet, hiperlipidemi ve diğer raporlar. Vakalar tek tek gelir; konu sonunda kural özeti ve yanlışları tekrar çözme var.'],
